@@ -86,6 +86,10 @@ The lab has back, forward, reload, home and an address bar, and the same page tw
 
 The inspector has five tabs: **Tokens**, **DOM**, **Style** (the rules that match the selected element, in cascade order, with origin and specificity, then its declared values and its computed style), **Boxes** (each box with x, y, width and height) and **Lines** (the lines of each block). When the engine and WebKit disagree, the differences come first, in text, with the value on each side.
 
+Each difference is also outlined over the page, on both sides: the box, the line or the element where the two disagree. Clicking one, on the page or in the list, selects its element, shows the value on each side, and draws dashed where the other side put the same thing. The button at the end of the address bar turns the outlines off when they get in the way of reading; with **Same as WebKit** there is nothing to outline.
+
+![The differences over the page: a cascade piece that ignores text-align leaves the centered and right-aligned text of the torture page on the left; each difference is outlined on both sides, and the selected one shows the value of each side in the inspector](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/courses/browser/differences.png)
+
 ![The Style tab with the front page's h1 selected and outlined on both sides: the three rules that match it, with origin and specificity, then its declared values and its computed style](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/courses/browser/style.png)
 
 ![The Boxes tab: the layout tree of the front page, each box with x, y, width and height](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/courses/browser/boxes.png)
@@ -189,7 +193,7 @@ cd learn-things && ./build.sh run -route browser
 | [Learn Rust](https://github.com/spider8/learn-rust) | Rust with the compiler at your side, from ownership to async and unsafe |
 | [Learn Go](https://github.com/spider8/learn-go) | Go from the first program to goroutines, mutexes and generics, graded by `go test` |
 | [Learn Shell](https://github.com/spider8/learn-shell) | shell scripts on the Mac's bash, from `printf` to `trap`, and guides to grep, sed and awk |
-| [Build Your Database](https://github.com/spider8/build-your-database) | a relational database, from varints to B-trees and indexes, in TypeScript, in SQLite's file format |
+| [Build Your Database](https://github.com/spider8/build-your-database) | a relational database, from varints to B-trees, a query planner and a write-ahead log, in TypeScript, in SQLite's file format |
 | [Build Your Editor](https://github.com/spider8/build-your-editor) | a Vim-like text editor, from the text buffer to operators, motions and text objects, in TypeScript, checked against Vim |
 | **Build Your Browser** (this one) | a browser engine, from the HTML tokenizer to the cascade, line breaking, painting and links, in TypeScript, checked against WebKit |
 

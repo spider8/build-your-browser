@@ -86,6 +86,10 @@ O laboratório tem voltar, avançar, recarregar, início e uma barra de endereç
 
 O painel da direita tem cinco abas: **Tokens**, **DOM**, **Estilo** (as regras que casam com o elemento escolhido, na ordem da cascata, com a origem e a especificidade, depois os valores declarados e o estilo computado), **Caixas** (cada caixa com x, y, largura e altura) e **Linhas** (as linhas de cada bloco). Quando o motor e o WebKit discordam, as diferenças vêm primeiro, em texto, com o valor de cada lado.
 
+Cada diferença também aparece contornada sobre a página, nos dois lados: a caixa, a linha ou o elemento em que os dois discordam. Um clique numa delas, na página ou na lista, escolhe o elemento, mostra o valor de cada lado e desenha tracejado onde o outro lado pôs a mesma coisa. O botão no fim da barra de endereço desliga os contornos quando atrapalham a leitura; com **Igual ao WebKit** não há o que contornar.
+
+![As diferenças sobre a página: uma cascata que não lê text-align deixa à esquerda o texto centrado e o alinhado à direita da página de tortura; cada diferença está contornada nos dois lados, e a escolhida mostra no painel o valor de cada lado](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/pt-BR/courses/browser/differences.png)
+
 ![A aba Estilo com o h1 da página inicial escolhido e contornado nos dois lados: as três regras que casam com ele, com a origem e a especificidade, depois os valores declarados e o estilo computado](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/pt-BR/courses/browser/style.png)
 
 ![A aba Caixas: a árvore de layout da página inicial, cada caixa com x, y, largura e altura](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/pt-BR/courses/browser/boxes.png)
@@ -189,7 +193,7 @@ cd learn-things && ./build.sh run -route browser
 | [Aprenda Rust](https://github.com/spider8/learn-rust/blob/main/README.pt-BR.md) | Rust com o compilador ao lado, de ownership a async e unsafe |
 | [Aprenda Go](https://github.com/spider8/learn-go/blob/main/README.pt-BR.md) | Go do primeiro programa a goroutines, mutexes e genéricos, corrigido pelo `go test` |
 | [Aprenda shell](https://github.com/spider8/learn-shell/blob/main/README.pt-BR.md) | scripts de shell no bash do Mac, do `printf` ao `trap`, e guias de grep, sed e awk |
-| [Banco do zero](https://github.com/spider8/build-your-database/blob/main/README.pt-BR.md) | um banco relacional, das varints às B-trees e índices, em TypeScript, no formato de arquivo do SQLite |
+| [Banco do zero](https://github.com/spider8/build-your-database/blob/main/README.pt-BR.md) | um banco relacional, das varints às B-trees, ao planner e ao log, em TypeScript, no formato de arquivo do SQLite |
 | [Editor do zero](https://github.com/spider8/build-your-editor/blob/main/README.pt-BR.md) | um editor parecido com o Vim, do buffer de texto aos operadores, movimentos e objetos de texto, em TypeScript, conferido com o Vim |
 | **Navegador do zero** (este) | um motor de navegador, do tokenizador de HTML à cascata, à quebra de linhas, à pintura e aos links, em TypeScript, conferido com o WebKit |
 
