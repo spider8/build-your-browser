@@ -20,7 +20,7 @@ Cada peça é conferida com o WebKit, o motor do Safari, que abre as mesmas pág
   <img src="https://img.shields.io/badge/WebKit-WKWebView-8E8E93?logo=safari&logoColor=white" alt="WebKit">
 </p>
 
-Parte do [Learn Things](https://github.com/spider8/learn-things/blob/main/README.pt-BR.md), nove cursos práticos num app de macOS.
+Parte do [Learn Things](https://github.com/spider8/learn-things/blob/main/README.pt-BR.md), dez cursos práticos num app de macOS.
 
 ![Navegador de bolso: o motor do curso e o WebKit desenham lado a lado a capa do site de bolso, com a aba DOM aberta no painel da direita](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/pt-BR/browser.png)
 
@@ -162,12 +162,12 @@ O `tools/browser/suites.mjs` filtra as suítes do html5lib e do WPT, a partir de
 
 - [`Resources/browser`](https://github.com/spider8/learn-things/tree/main/Resources/browser): os enunciados, os códigos iniciais e os testes em `en/` e `pt/`, o site de bolso em `site/`, a página do laboratório em `web/`, e em `js/` as peças de referência, o núcleo comum, as fontes de bolso e os casos gravados.
 - [`Sources/BrowserCore`](https://github.com/spider8/learn-things/tree/main/Sources/BrowserCore) carrega esses arquivos e monta a página do laboratório; [`Sources/BrowserUI`](https://github.com/spider8/learn-things/tree/main/Sources/BrowserUI) tem a Visão geral, o Navegador de bolso e o painel dele.
-- [`Sources/PieceCore`](https://github.com/spider8/learn-things/tree/main/Sources/PieceCore) e [`Sources/PieceUI`](https://github.com/spider8/learn-things/tree/main/Sources/PieceUI) são divididos com os cursos de TCP, Banco de dados e Editor de texto: o TypeScript sem os tipos rodando no JavaScriptCore, com um segundo de prazo por teste, e a tela do checkpoint.
+- [`Sources/PieceCore`](https://github.com/spider8/learn-things/tree/main/Sources/PieceCore) e [`Sources/PieceUI`](https://github.com/spider8/learn-things/tree/main/Sources/PieceUI) são divididos com os cursos de TCP, Banco de dados, Editor de texto e Projeção 3D: o TypeScript sem os tipos rodando no JavaScriptCore, com um segundo de prazo por teste, e a tela do checkpoint.
 - [`tools/browser`](https://github.com/spider8/learn-things/tree/main/tools/browser): os scripts em Node e em Swift acima.
 
 ## Como usar
 
-Navegador do zero é um dos nove cursos do [Learn Things](https://github.com/spider8/learn-things/blob/main/README.pt-BR.md), um app nativo para macOS. Os cursos dividem a mesma janela e, com ela, o histórico de estudo, a busca em todos os cursos, os marcadores, as anotações e uma revisão diária dos exercícios e perguntas de SQL, Parsers, Rust, Go e Shell. O curso e o código dele moram naquele repositório.
+Navegador do zero é um dos dez cursos do [Learn Things](https://github.com/spider8/learn-things/blob/main/README.pt-BR.md), um app nativo para macOS. Os cursos dividem a mesma janela e, com ela, o histórico de estudo, a busca em todos os cursos, os marcadores, as anotações e uma revisão diária dos exercícios e perguntas de SQL, Parsers, Rust, Go e Shell. O curso e o código dele moram naquele repositório.
 
 **Baixe** o app na [release mais recente](https://github.com/spider8/learn-things/releases/latest): macOS 26 ou mais novo, em Apple silicon. O app é assinado, mas não é notarizado pela Apple, então na primeira vez o macOS se recusa a abri-lo: abra **Ajustes do Sistema › Privacidade e Segurança** e clique em **Abrir Mesmo Assim**, que pede uma vez a senha de um administrador. As notas da release têm o passo a passo.
 
@@ -196,6 +196,7 @@ cd learn-things && ./build.sh run -route browser
 | [Banco do zero](https://github.com/spider8/build-your-database/blob/main/README.pt-BR.md) | um banco relacional, das varints às B-trees, ao planner e ao log, em TypeScript, no formato de arquivo do SQLite |
 | [Editor do zero](https://github.com/spider8/build-your-editor/blob/main/README.pt-BR.md) | um editor parecido com o Vim, do buffer de texto aos operadores, movimentos e objetos de texto, em TypeScript, conferido com o Vim |
 | **Navegador do zero** (este) | um motor de navegador, do tokenizador de HTML à cascata, à quebra de linhas, à pintura e aos links, em TypeScript, conferido com o WebKit |
+| [Projeção 3D do zero](https://github.com/spider8/build-your-3d-projection/blob/main/README.pt-BR.md) | um pequeno motor 3D, de um ponto na tela à vista isométrica, às faces, à luz, à câmera, à perspectiva e ao recorte, em TypeScript, desenhado em SVG |
 
 ## Licença
 
