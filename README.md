@@ -32,7 +32,7 @@ Part of [Learn Things](https://github.com/spider8/learn-things/blob/main/README.
 - **The pocket site:** 11 pages in each language, all inside the course's subset, with seven short stories about browser history and a torture page of the cases that are hardest to get right. Nothing is fetched from the internet.
 - **WebKit as the judge:** the tests carry 6 pages recorded from WebKit (the tree, every computed style, the boxes, the words, the text runs and the element under 40 points of each page), plus 1,843 html5lib tokenizer cases, 316 tree cases and 198 WPT address cases, filtered to the subset.
 - **Pocket fonts:** Helvetica, Georgia, Times, Verdana and Menlo, four styles each, as a table taken from CoreText: the advance of every character, the kerning pairs, the ligatures and the vertical metrics. Your layout measures text in plain JavaScript and gets the widths WebKit gets.
-- **229 wrong answers:** plausible mistakes, each one caught by at least one test, in both languages.
+- **237 wrong answers:** plausible mistakes, each one caught by at least one test, in both languages.
 - **English and Brazilian Portuguese:** statements, hints, tests, chapters and the pocket site exist in both.
 
 ## The pieces
@@ -58,11 +58,11 @@ The subset is stated on screen. HTML without forms, tables, images, scripts or f
 
 ## Checkpoints
 
-A checkpoint opens with its statement and the starter code in a TypeScript editor. The statement ends with what comes ready for that piece (the types and the helper functions), and the four largest pieces (`tokenizer`, `tree`, `cascade` and `navigation`) come with a plan of attack in the order of the tests. **Test** (⌘↩) runs every test; a test is a list of steps, and the one that fails shows the expected value, the actual one and the line in your file. Each checkpoint has five hints, shown one at a time, and the solution is a click away, after a confirmation.
+A checkpoint opens with its statement and the starter code in a TypeScript editor with suggestions after a dot. The statement ends with what comes ready for that piece (the types and the helper functions), and the four largest pieces (`tokenizer`, `tree`, `cascade` and `navigation`) come with a plan of attack in the order of the tests. **Test** (⌘↩) runs every test; a test is a list of steps, and the one that fails shows the expected value, the actual one and the line in your file. Each checkpoint has five hints, shown one at a time, and the solution is a click away, after a confirmation.
 
 ![The Lines checkpoint with the starter code: the first test fails and shows the three lines WebKit makes of a sentence in a block 120 pixels wide](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/courses/browser/checkpoint.png)
 
-The inspector has two panels: **Reading**, with the idea behind the piece and its rules in a few lines, and **Spec**. When a test fails or the file doesn't compile, **Explain** asks the Mac's on-device model what went wrong. Once every test passes, **Try in lab** opens the Pocket Browser running your pieces.
+The inspector has two panels: **Reading**, with the idea behind the piece and its rules in a few lines, and **Prompt**. When a test fails or the file doesn't compile, **Explain** asks the Mac's on-device model what went wrong. Once every test passes, **Try in lab** opens the Pocket Browser running your pieces.
 
 ## WebKit as the judge
 
@@ -118,7 +118,7 @@ The last chapter lists what a real browser adds (floats, flexbox and grid, image
 `swift test` checks, in English and in Portuguese, that:
 
 - every checkpoint's solution passes all its tests, and its starter code fails on an expectation, not on an exception or a timeout;
-- each of the 229 wrong answers fails at least one test;
+- each of the 237 wrong answers fails at least one test;
 - the reference engine matches the 6 recorded WebKit pages, and the judge catches a tokenizer that changes the text;
 - the reference passes the 1,843 tokenizer, 316 tree and 198 address cases, and the tokenizer and tree statements state those counts;
 - both languages have the same checkpoints, tests and chapters, with no Portuguese in the English text and no English in the Portuguese prose;
