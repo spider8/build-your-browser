@@ -188,9 +188,9 @@ cd learn-things && ./build.sh run -route browser
 
 | Curso | O que você constrói ou pratica |
 |---|---|
-| [TCP do zero](https://github.com/spider8/build-your-tcp/blob/main/README.pt-BR.md) | uma pilha TCP/IP e um servidor HTTP/1.1 em cima dela, peça por peça, em TypeScript |
+| [Redes](https://github.com/spider8/build-your-tcp/blob/main/README.pt-BR.md) | o driver de uma placa de rede, os pacotes, uma pilha TCP/IP e um servidor HTTP/1.1, peça por peça, em TypeScript |
 | [SQL a fundo](https://github.com/spider8/learn-sql/blob/main/README.pt-BR.md) | SQL do modelo relacional a índices, planos e concorrência, num PostgreSQL de verdade |
-| [Parsers na prática](https://github.com/spider8/parsers/blob/main/README.pt-BR.md) | gramáticas e as principais técnicas de parsing, da descida recursiva ao Earley, com 32 exercícios para resolver em TypeScript |
+| [Tokenizers e Parsers na prática](https://github.com/spider8/parsers/blob/main/README.pt-BR.md) | um tokenizador escrito à mão, gramáticas e as principais técnicas de parsing, da descida recursiva ao Earley, com 40 exercícios para resolver em TypeScript |
 | [Aprenda Rust](https://github.com/spider8/learn-rust/blob/main/README.pt-BR.md) | Rust com o compilador ao lado, de ownership a async e unsafe |
 | [Aprenda Go](https://github.com/spider8/learn-go/blob/main/README.pt-BR.md) | Go do primeiro programa a goroutines, mutexes e genéricos, corrigido pelo `go test` |
 | [Aprenda shell](https://github.com/spider8/learn-shell/blob/main/README.pt-BR.md) | scripts de shell no bash do Mac, do `printf` ao `trap`, e guias de grep, sed e awk |
