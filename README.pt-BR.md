@@ -26,13 +26,14 @@ Parte do [Learn Things](https://github.com/spider8/learn-things/blob/main/README
 
 ## O que tem dentro
 
-- **12 checkpoints em quatro partes, com 121 testes.** Cada checkpoint é uma etapa do motor, do `tokenize` ao `History`, e você a escreve em TypeScript dentro do app. As peças que você ainda não escreveu são as de referência, então o navegador funciona desde o primeiro minuto e dá para começar por qualquer peça.
-- **8 capítulos**, dois por parte, que explicam o porquê antes do código, de *Da URL ao pixel* a *O que falta para um navegador de verdade*.
+- **12 checkpoints em quatro partes, com 124 testes.** Cada checkpoint é uma etapa do motor, do `tokenize` ao `History`, e você a escreve em TypeScript dentro do app. As peças que você ainda não escreveu são as de referência, então o navegador funciona desde o primeiro minuto e dá para começar por qualquer peça.
+- **12 capítulos**, de dois a quatro por parte, que explicam o porquê antes do código, de *Da URL ao pixel* a *O que falta para um navegador de verdade*.
+- **31 figuras** nos capítulos: avance o tokenizador um caractere de cada vez, faça margens colapsarem, decida quem ganha uma cascata, mude uma propriedade e veja que etapas rodam de novo.
 - **Navegador de bolso:** uma barra de endereço e a mesma página desenhada duas vezes, pelo motor do curso à esquerda e pelo WebKit à direita. O painel mostra os tokens, o DOM, a cascata, as caixas e as linhas da página.
 - **O site de bolso:** 11 páginas em cada idioma, todas dentro do subconjunto do curso, com sete textos curtos sobre a história dos navegadores e uma página de tortura com os casos mais difíceis de acertar. Nada vem da internet.
 - **O WebKit como juiz:** os testes levam 6 páginas gravadas do WebKit (a árvore, cada estilo computado, as caixas, as palavras, os trechos de texto e o elemento sob 40 pontos de cada página), mais 1.843 casos de tokenizador e 316 de árvore do html5lib e 198 casos de endereço do WPT, filtrados pelo subconjunto.
 - **Fontes de bolso:** Helvetica, Georgia, Times, Verdana e Menlo, em quatro estilos cada, numa tabela tirada do CoreText: o avanço de cada caractere, os pares de kerning, as ligaduras e as métricas verticais. O seu layout mede o texto em JavaScript puro e chega às larguras do WebKit.
-- **237 respostas erradas:** erros plausíveis, cada um pego por pelo menos um teste, nos dois idiomas.
+- **342 respostas erradas:** erros plausíveis, cada um pego por pelo menos um teste, nos dois idiomas.
 - **Inglês e português do Brasil:** enunciados, dicas, testes, capítulos e o site de bolso existem nos dois.
 
 ## As peças
@@ -74,7 +75,7 @@ Parte do que o WebKit faz não está escrito em especificação nenhuma, e os en
 
 ## Visão geral
 
-A Visão geral mostra o motor como um mapa das doze peças em quatro camadas, com a situação de cada uma: sua (passa em todos os testes), começada ou a de referência. Escolher uma peça mostra o que você escreve nela, o capítulo dela e quantos testes passam. Acima do mapa, um cartão abre a próxima peça a construir.
+A Visão geral mostra o motor como um mapa das doze peças em quatro camadas, com a situação de cada uma: sua (passa em todos os testes), começada ou a de referência. Escolher uma peça mostra o que você escreve nela, o capítulo dela e quantos testes passam. Acima do mapa, um cartão abre o primeiro capítulo por ler ou a próxima peça a construir.
 
 ![Visão geral: o mapa das doze peças em quatro partes, com a peça escolhida no painel da direita](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/pt-BR/courses/browser/overview.png)
 
@@ -96,7 +97,7 @@ Cada diferença também aparece contornada sobre a página, nos dois lados: a ca
 
 ![A aba Linhas: cada bloco da página inicial e as linhas dele, com a posição, o tamanho e o texto de cada uma](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/pt-BR/courses/browser/lines.png)
 
-**Referência** e **Minhas peças** trocam o motor. Com **Minhas peças**, cada peça sua que passou em todos os testes entra no lugar da de referência, na última versão que passou: mexer numa peça nunca quebra a página no meio do caminho, e o código novo entra quando passar de novo. Um aviso diz quais estão em uso. Se uma delas não compila, o navegador volta para as peças de referência e diz qual arquivo falhou; uma exceção lançada por uma peça sua aparece acima da página.
+**Referência** e **Minhas peças** trocam o motor. Com **Minhas peças**, cada peça sua que passou em todos os testes entra no lugar da de referência, na última versão que passou: mexer numa peça nunca quebra a página no meio do caminho, e o código novo entra quando passar de novo. Um aviso diz quais estão em uso. Se uma delas não compila, o navegador volta para as peças de referência e diz qual arquivo falhou; uma exceção lançada por uma peça sua aparece acima da página, e um laço que passa de 3 segundos é interrompido, com o nome da peça.
 
 ### O site de bolso
 
@@ -106,10 +107,10 @@ O site mora em `http://pocket.test/`. A capa leva a sete textos curtos: o WorldW
 
 | Parte | Capítulos |
 | --- | --- |
-| 1. Do texto à árvore | *Da URL ao pixel*, *Por que o HTML nunca dá erro* |
-| 2. Do CSS ao estilo | *A cascata*, *Valor especificado, computado e usado* |
+| 1. Do texto à árvore | *Da URL ao pixel*, *Uma máquina que lê tags*, *Por que o HTML nunca dá erro* |
+| 2. Do CSS ao estilo | *Ler uma folha de estilo*, *A cascata*, *Valor especificado, computado e usado* |
 | 3. Caixas e linhas | *Tudo é uma caixa*, *Como o texto vira linhas* |
-| 4. Pixels e cliques | *Uma lista do que pintar*, *O que falta para um navegador de verdade* |
+| 4. Pixels e cliques | *Uma lista do que pintar*, *Quanto custa uma mudança*, *O que um endereço diz*, *O que falta para um navegador de verdade* |
 
 O último capítulo lista o que um navegador de verdade acrescenta (floats, flexbox e grid, imagens e fontes da web, a rede, o JavaScript, processos e sandboxes) e onde ler depois, a começar por [Web Browser Engineering](https://browser.engineering/), de Pavel Panchekha e Chris Harrelson.
 
@@ -118,7 +119,7 @@ O último capítulo lista o que um navegador de verdade acrescenta (floats, flex
 O `swift test` confere, em inglês e em português, que:
 
 - a solução de cada checkpoint passa em todos os testes, e o código inicial falha numa conferência, não numa exceção nem por tempo;
-- cada uma das 237 respostas erradas falha em pelo menos um teste;
+- cada uma das 337 respostas erradas falha em pelo menos um teste;
 - o motor de referência bate com as 6 páginas gravadas do WebKit, e o juiz pega um tokenizador que muda o texto;
 - a referência passa nos 1.843 casos de tokenizador, nos 316 de árvore e nos 198 de endereço, e os enunciados do tokenizador e da árvore citam esses números;
 - os dois idiomas têm os mesmos checkpoints, testes e capítulos, sem português no texto em inglês e sem inglês na prosa em português;
@@ -189,7 +190,7 @@ cd learn-things && ./build.sh run -route browser
 |---|---|
 | [TCP do zero](https://github.com/spider8/build-your-tcp/blob/main/README.pt-BR.md) | uma pilha TCP/IP e um servidor HTTP/1.1 em cima dela, peça por peça, em TypeScript |
 | [SQL a fundo](https://github.com/spider8/learn-sql/blob/main/README.pt-BR.md) | SQL do modelo relacional a índices, planos e concorrência, num PostgreSQL de verdade |
-| [Parsers na prática](https://github.com/spider8/parsers/blob/main/README.pt-BR.md) | gramáticas e as principais técnicas de parsing, da descida recursiva ao Earley, com 25 parsers para escrever em TypeScript |
+| [Parsers na prática](https://github.com/spider8/parsers/blob/main/README.pt-BR.md) | gramáticas e as principais técnicas de parsing, da descida recursiva ao Earley, com 32 exercícios para resolver em TypeScript |
 | [Aprenda Rust](https://github.com/spider8/learn-rust/blob/main/README.pt-BR.md) | Rust com o compilador ao lado, de ownership a async e unsafe |
 | [Aprenda Go](https://github.com/spider8/learn-go/blob/main/README.pt-BR.md) | Go do primeiro programa a goroutines, mutexes e genéricos, corrigido pelo `go test` |
 | [Aprenda shell](https://github.com/spider8/learn-shell/blob/main/README.pt-BR.md) | scripts de shell no bash do Mac, do `printf` ao `trap`, e guias de grep, sed e awk |

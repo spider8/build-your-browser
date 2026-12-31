@@ -26,13 +26,14 @@ Part of [Learn Things](https://github.com/spider8/learn-things/blob/main/README.
 
 ## What's inside
 
-- **12 checkpoints in four parts, with 121 tests.** Each checkpoint is one stage of the engine, from `tokenize` to `History`. You write it in TypeScript inside the app. The pieces you haven't written yet are the reference ones, so the browser works from the first minute and you can start with any piece.
-- **8 chapters**, two per part, that explain the why before the code, from *From URL to pixel* to *What a real browser still needs*.
+- **12 checkpoints in four parts, with 124 tests.** Each checkpoint is one stage of the engine, from `tokenize` to `History`. You write it in TypeScript inside the app. The pieces you haven't written yet are the reference ones, so the browser works from the first minute and you can start with any piece.
+- **12 chapters**, two to four per part, that explain the why before the code, from *From URL to pixel* to *What a real browser still needs*.
+- **31 figures** in the chapters: step the tokenizer one character at a time, make margins collapse, decide who wins a cascade, change a property and see which stages run again.
 - **Pocket Browser:** an address bar and the same page drawn twice, by the course engine on the left and by WebKit on the right. The inspector shows the page's tokens, DOM, cascade, boxes and lines.
 - **The pocket site:** 11 pages in each language, all inside the course's subset, with seven short stories about browser history and a torture page of the cases that are hardest to get right. Nothing is fetched from the internet.
 - **WebKit as the judge:** the tests carry 6 pages recorded from WebKit (the tree, every computed style, the boxes, the words, the text runs and the element under 40 points of each page), plus 1,843 html5lib tokenizer cases, 316 tree cases and 198 WPT address cases, filtered to the subset.
 - **Pocket fonts:** Helvetica, Georgia, Times, Verdana and Menlo, four styles each, as a table taken from CoreText: the advance of every character, the kerning pairs, the ligatures and the vertical metrics. Your layout measures text in plain JavaScript and gets the widths WebKit gets.
-- **237 wrong answers:** plausible mistakes, each one caught by at least one test, in both languages.
+- **342 wrong answers:** plausible mistakes, each one caught by at least one test, in both languages.
 - **English and Brazilian Portuguese:** statements, hints, tests, chapters and the pocket site exist in both.
 
 ## The pieces
@@ -74,7 +75,7 @@ Some of what WebKit does is written in no specification, and the statements and 
 
 ## Overview
 
-The Overview shows the engine as a map of its twelve pieces in four layers, with the state of each one: yours (it passes every test), started, or the reference. Selecting a piece shows what you write in it, its chapter and how many of its tests pass. Above the map, a card opens the next piece to build.
+The Overview shows the engine as a map of its twelve pieces in four layers, with the state of each one: yours (it passes every test), started, or the reference. Selecting a piece shows what you write in it, its chapter and how many of its tests pass. Above the map, a card opens the first chapter you haven't read or the next piece to build.
 
 ![Overview: the map of the twelve pieces in four parts, with the selected piece in the inspector](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/courses/browser/overview.png)
 
@@ -96,7 +97,7 @@ Each difference is also outlined over the page, on both sides: the box, the line
 
 ![The Lines tab: each block of the front page and its lines, with the position, the size and the text of each one](https://raw.githubusercontent.com/spider8/learn-things/main/docs/screenshots/courses/browser/lines.png)
 
-**Reference** and **My pieces** switch the engine. With **My pieces**, every piece of yours that has passed all its tests replaces the reference one, in the last version that passed: editing a piece never breaks the page halfway, and the new code goes in once it passes again. A note lists which ones are in use. If one of them doesn't compile, the browser goes back to the reference pieces and says which file failed; an exception thrown by one of your pieces appears above the page.
+**Reference** and **My pieces** switch the engine. With **My pieces**, every piece of yours that has passed all its tests replaces the reference one, in the last version that passed: editing a piece never breaks the page halfway, and the new code goes in once it passes again. A note lists which ones are in use. If one of them doesn't compile, the browser goes back to the reference pieces and says which file failed; an exception thrown by one of your pieces appears above the page, and a loop that runs for more than 3 seconds is stopped, with the name of the piece.
 
 ### The pocket site
 
@@ -106,10 +107,10 @@ The site lives at `http://pocket.test/`. Its front page leads to seven short sto
 
 | Part | Chapters |
 | --- | --- |
-| 1. From Text to Tree | *From URL to pixel*, *Why HTML never fails* |
-| 2. From CSS to Style | *The cascade*, *Specified, computed and used values* |
+| 1. From Text to Tree | *From URL to pixel*, *A machine that reads tags*, *Why HTML never fails* |
+| 2. From CSS to Style | *Reading a style sheet*, *The cascade*, *Specified, computed and used values* |
 | 3. Boxes and Lines | *Everything is a box*, *How text becomes lines* |
-| 4. Pixels and Clicks | *A list of things to paint*, *What a real browser still needs* |
+| 4. Pixels and Clicks | *A list of things to paint*, *What a change costs*, *What an address says*, *What a real browser still needs* |
 
 The last chapter lists what a real browser adds (floats, flexbox and grid, images and web fonts, the network, JavaScript, processes and sandboxes) and where to read next, starting with [Web Browser Engineering](https://browser.engineering/) by Pavel Panchekha and Chris Harrelson.
 
@@ -118,7 +119,7 @@ The last chapter lists what a real browser adds (floats, flexbox and grid, image
 `swift test` checks, in English and in Portuguese, that:
 
 - every checkpoint's solution passes all its tests, and its starter code fails on an expectation, not on an exception or a timeout;
-- each of the 237 wrong answers fails at least one test;
+- each of the 337 wrong answers fails at least one test;
 - the reference engine matches the 6 recorded WebKit pages, and the judge catches a tokenizer that changes the text;
 - the reference passes the 1,843 tokenizer, 316 tree and 198 address cases, and the tokenizer and tree statements state those counts;
 - both languages have the same checkpoints, tests and chapters, with no Portuguese in the English text and no English in the Portuguese prose;
@@ -189,7 +190,7 @@ cd learn-things && ./build.sh run -route browser
 |---|---|
 | [Build Your TCP](https://github.com/spider8/build-your-tcp) | a TCP/IP stack and an HTTP/1.1 server on top of it, piece by piece, in TypeScript |
 | [Learn SQL](https://github.com/spider8/learn-sql) | SQL from the relational model to indexes, plans and concurrency, on a real PostgreSQL |
-| [Learn Parsers](https://github.com/spider8/parsers) | grammars and the main parsing techniques, from recursive descent to Earley, with 25 parsers to write in TypeScript |
+| [Learn Parsers](https://github.com/spider8/parsers) | grammars and the main parsing techniques, from recursive descent to Earley, with 32 exercises to solve in TypeScript |
 | [Learn Rust](https://github.com/spider8/learn-rust) | Rust with the compiler at your side, from ownership to async and unsafe |
 | [Learn Go](https://github.com/spider8/learn-go) | Go from the first program to goroutines, mutexes and generics, graded by `go test` |
 | [Learn Shell](https://github.com/spider8/learn-shell) | shell scripts on the Mac's bash, from `printf` to `trap`, and guides to grep, sed and awk |
